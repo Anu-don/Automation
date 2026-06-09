@@ -1,0 +1,43 @@
+# Playwright Pro - Project Summary and Target URLs
+
+This file lists the target websites and core functionality for each project in this repository.
+
+1. Project 1: Google Search Automation
+   - Target: https://www.google.com
+   - Features: Search query execution, screenshot capture of results.
+
+2. Project 2: Login Automation
+   - Target: Web application login pages.
+   - Features: Automated login flow.
+
+3. Project 3: Web & Flipkart Scraping
+   - Target: https://www.flipkart.com, Books to Scrape (http://books.toscrape.com/)
+   - Features: Product data extraction, CSV export.
+
+4. Project 4: PDF Generation
+   - Target: Any URL (e.g., https://playwright.dev, https://python.org)
+   - Features: Full-page PDF and PNG generation.
+
+5. Project 5: Form Automation
+   - Target: Web forms.
+   - Features: Automated form filling and submission.
+
+6. Project 6: Network Interceptor
+   - Target: Any URL.
+   - Features: Intercepting network requests/responses, modifying headers or blocking resources.
+
+7. Project 7: Parallel Browsing (Pytest)
+   - Targets: playwright.dev, github.com, google.com, wikipedia.org, python.org
+   - Features: Running tests across multiple URLs in parallel using pytest-playwright.
+
+8. Project 8: Visual Regression (Pytest)
+   - Target: https://playwright.dev
+   - Features: Snapshot comparison, visual testing of UI components.
+
+9. Project 9: Geolocation Spoofer
+   - Target: maps.google.com or location-aware sites.
+   - Features: Emulating different geographical locations (London, Mumbai, New York, Tokyo).
+
+10. Project 10: Async Multi-site Monitor
+    - Targets: playwright.dev, python.org, github.com, docs.python.org
+    - Features: Asynchronous health monitoring, performance check, keyword validation.
