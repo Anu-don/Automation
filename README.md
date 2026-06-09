@@ -1,4 +1,4 @@
-# Playwright Pro - 10 Projects
+# Automation with Playwright - 10 Projects
 
 This repository contains 10 automation projects implemented using Python and Playwright. These projects cover various aspects of web automation, from simple search to complex network interception and visual regression.
 
